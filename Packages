@@ -20,16 +20,16 @@ RootHide: true
 Tag: roothide::compatible
 
 Package: com.jumeny.inputbridge
-Version: 0.13.0
+Version: 0.14.0
 Architecture: iphoneos-arm64e
 Maintainer: jumeny
-Installed-Size: 324
+Installed-Size: 340
 Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.jumeny.inputbridge_0.13.0_iphoneos-arm64e.deb
-Size: 47994
-MD5sum: b56f61287efde42a231850b61484a483
-SHA1: 992108542417ee7dba77f2553a946dde28835877
-SHA256: f05d6f89820de588603b4be1b88acd831d95035b8cb3b58185c1d232b11f7b61
+Filename: debs/com.jumeny.inputbridge_0.14.0_iphoneos-arm64e.deb
+Size: 53916
+MD5sum: e0658e0d7908374dbe90e8ab086715bf
+SHA1: 57f9f683bd131f98550d795e6ee9a0dca07b8b99
+SHA256: 307a019f63c2268877ec4753460324eb7f8f07b1c0b7e8d84b7b78956a2f6fc4
 Section: Tweaks
 Description: InputBridge profile editor and per-app keyboard/mouse-to-touch mapping framework for iPadOS.
 Author: jumeny
