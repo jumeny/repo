@@ -1,0 +1,38 @@
+Package: app.unbound.ios
+Version: 1.14.0
+Architecture: iphoneos-arm64e
+Maintainer: eternal, acquitelol, Adrian Castro
+Installed-Size: 4480
+Depends: ellekit, uikittools
+Conflicts: app.enmity, mod.vendetta, app.pyoncord
+Filename: debs/app.unbound.ios_1.14.0_iphoneos-arm64e.deb
+Size: 1158304
+MD5sum: 11ae353fa98bb57cb0fcfec62762c17e
+SHA1: 30ebecf36686aa20ab10e634ba822906c6c6ba06
+SHA256: deb7fe18e4346a083e6c9b8cce5a0ccc8206d457a12714ef4beac4385adb3edd
+Section: Tweaks
+Description: A client modification for Discord on mobile. Install plugins, themes, fonts, and icon packs on the official Discord app.
+Author: Unbound Team
+Icon: https://builds.unbound.rip/repo/icon.png
+Name: Unbound
+Sileodepiction: https://builds.unbound.rip/repo/depictions/unbound.json
+RootHide: true
+Tag: roothide::compatible
+
+Package: com.jumeny.inputbridge
+Version: 0.13.0
+Architecture: iphoneos-arm64e
+Maintainer: jumeny
+Installed-Size: 324
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.jumeny.inputbridge_0.13.0_iphoneos-arm64e.deb
+Size: 47994
+MD5sum: b56f61287efde42a231850b61484a483
+SHA1: 992108542417ee7dba77f2553a946dde28835877
+SHA256: f05d6f89820de588603b4be1b88acd831d95035b8cb3b58185c1d232b11f7b61
+Section: Tweaks
+Description: InputBridge profile editor and per-app keyboard/mouse-to-touch mapping framework for iPadOS.
+Author: jumeny
+Name: InputBridge
+RootHide: true
+Tag: roothide::compatible

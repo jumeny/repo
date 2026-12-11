@@ -1,0 +1,10 @@
+Origin: jumeny
+Label: jumeny
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm64e
+Components: main
+Description: Minimal RootHide package repository
+SHA256:
+ ad904cf0a63a822052326bf05314c3800c4f6bc66fa82e5196baff439519814d 1391 Packages
+ 8ad5272e05766edf49fca8bdcf84b37b80a22ebee4bf389d120c10ed015cc82f 775 Packages.gz
