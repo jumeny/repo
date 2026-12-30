@@ -2,8 +2,6 @@ name: Update APT repository
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '*/15 * * * *'
 
 permissions:
   contents: write
