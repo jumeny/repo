@@ -190,7 +190,7 @@ def main() -> int:
         raise RuntimeError("No RootHide packages were synchronized.")
 
     subprocess.run(
-        ["dpkg-scanpackages", "-m", "-a", ARCH, "debs", "/dev/null"],
+        ["dpkg-scanpackages", "-m", "debs", "/dev/null"],
         cwd=ROOT, check=True, stdout=(ROOT / "Packages").open("w", encoding="utf-8")
     )
     add_roothide_metadata(ROOT / "Packages")
